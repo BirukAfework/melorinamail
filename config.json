@@ -1,0 +1,10 @@
+{
+    "SENDER_EMAIL": "bkmen2580@gmail.com",
+    "APP_PASSWORD": "knme uurw zvad efqc",
+    "SMTP_SERVER": "smtp.gmail.com",
+    "SMTP_PORT": 587,
+    "DEFAULT_TXT_FILE": "message.txt",
+    "DEFAULT_HTML_FILE": "message2.html",
+    "DEFAULT_EMAILS_FILE": "emails.txt",
+    "TRACKING_BASE_URL": "http://localhost:5000/t/"
+}

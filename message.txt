@@ -1,0 +1,8 @@
+Important Update Regarding Your Account
+Hello,
+
+This is a test message from the Python Bulk Email Sender.
+We are checking the plain text functionality.
+
+Best regards,
+The Team
